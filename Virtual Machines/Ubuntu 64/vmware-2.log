@@ -1,0 +1,358 @@
+2025-12-19T05:47:26.863Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Log for VMware Workstation pid=12212 version=25.0.0 build=24995812 option=Release
+2025-12-19T05:47:26.863Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] The host is x86_64.
+2025-12-19T05:47:26.863Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Host codepage=windows-1252 encoding=windows-1252
+2025-12-19T05:47:26.863Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Host is Windows 11 Pro, 64-bit (Build 26200.7462)
+2025-12-19T05:47:26.863Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Host offset from UTC is -05:45.
+2025-12-19T05:47:26.788Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VTHREAD 12192 "vmx"
+2025-12-19T05:47:26.801Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DictionaryLoad: Cannot open file "C:\ProgramData\VMware\vCenterServer\cfg\vsphereFeatures\vsphereFeatures.cfg": The system cannot find the path specified.
+2025-12-19T05:47:26.801Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] [msg.dictionary.load.openFailed] Cannot open file "C:\ProgramData\VMware\vCenterServer\cfg\vsphereFeatures\vsphereFeatures.cfg": The system cannot find the path specified.
+2025-12-19T05:47:26.801Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] FeatureStateLib: Error while loading feature config file: C:\ProgramData\VMware\vCenterServer\cfg\vsphereFeatures\vsphereFeatures.cfg, using default feature state values.
+2025-12-19T05:47:26.802Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DictionaryLoad: Cannot open file "C:\ProgramData\VMware\vCenterServer\cfg\vsphereFeatures\techPreview.cfg": The system cannot find the path specified.
+2025-12-19T05:47:26.802Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] [msg.dictionary.load.openFailed] Cannot open file "C:\ProgramData\VMware\vCenterServer\cfg\vsphereFeatures\techPreview.cfg": The system cannot find the path specified.
+2025-12-19T05:47:26.802Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] FeatureStateLib: Error while loading tech preview config file: C:\ProgramData\VMware\vCenterServer\cfg\vsphereFeatures\techPreview.cfg, using default (disabled) for all Tech Preview features.
+2025-12-19T05:47:26.803Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] LOCALE windows-1252 -> NULL User=409 System=409
+2025-12-19T05:47:26.803Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Msg_SetLocaleEx: HostLocale=windows-1252 UserLocale=NULL
+2025-12-19T05:47:26.820Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DictionaryLoad: Cannot open file "C:\Users\rupak\AppData\Roaming\VMware\config.ini": The system cannot find the file specified.
+2025-12-19T05:47:26.820Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Msg_Reset:
+2025-12-19T05:47:26.820Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] [msg.dictionary.load.openFailed] Cannot open file "C:\Users\rupak\AppData\Roaming\VMware\config.ini": The system cannot find the file specified.
+2025-12-19T05:47:26.820Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ----------------------------------------
+2025-12-19T05:47:26.820Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ConfigDB: Failed to load C:\Users\rupak\AppData\Roaming\VMware\config.ini
+2025-12-19T05:47:26.820Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] OBJLIB-LIB: Objlib initialized.
+2025-12-19T05:47:26.827Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DictionaryLoad: Cannot open file "C:\Users\rupak\AppData\Roaming\VMware\config.ini": The system cannot find the file specified.
+2025-12-19T05:47:26.827Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] [msg.dictionary.load.openFailed] Cannot open file "C:\Users\rupak\AppData\Roaming\VMware\config.ini": The system cannot find the file specified.
+2025-12-19T05:47:26.827Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PREF Optional preferences file not found at C:\Users\rupak\AppData\Roaming\VMware\config.ini. Using default values.
+2025-12-19T05:47:26.857Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: OpenSSL using default provider
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: Client usage
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: protocol list tls1.2,tls1.3
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: protocol min 0x303 max 0x304
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: protocol list tls1.2,tls1.3 (openssl flags 0x16000000)
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: cipher list ECDHE+AESGCM:RSA+AESGCM:ECDHE+AES:RSA+AES
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: cipher suites TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384
+2025-12-19T05:47:26.859Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: curves list prime256v1:secp384r1:secp521r1
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: Server usage
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: protocol list tls1.2,tls1.3
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: protocol min 0x303 max 0x304
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: protocol list tls1.2,tls1.3 (openssl flags 0x16000000)
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: cipher list ECDHE+AESGCM:RSA+AESGCM:ECDHE+AES:RSA+AES
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: cipher suites TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384
+2025-12-19T05:47:26.861Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] lib/ssl: curves list prime256v1:secp384r1:secp521r1
+2025-12-19T05:47:27.148Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Hostname=ThinkPad
+2025-12-19T05:47:28.605Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IP=fe80::944c:124b:b96a:9fee%11
+2025-12-19T05:47:28.605Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IP=fe80::c036:ba1e:628f:41a7%20
+2025-12-19T05:47:28.605Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IP=fe80::fd27:d6fb:f6c1:3344%8
+2025-12-19T05:47:28.605Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IP=192.168.233.1
+2025-12-19T05:47:28.605Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IP=192.168.243.1
+2025-12-19T05:47:28.605Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IP=10.20.95.166
+2025-12-19T05:47:28.632Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] System uptime 1157556102 us
+2025-12-19T05:47:28.632Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Command line: "C:\Program Files (x86)\VMware\VMware Workstation\x64\vmware-vmx.exe" "-T" "querytoken" "-s" "vmx.stdio.keep=TRUE" "-#" "product=1;name=VMware Workstation;version=25.0.0;buildnumber=24995812;licensename=VMware Workstation;licenseversion=17.0;" "-@" "pipe=\\.\pipe\vmxdfbebc8292bfd9ab;msgs=ui" "C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\Ubuntu 64.vmx"
+2025-12-19T05:47:28.632Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Msg_SetLocaleEx: HostLocale=windows-1252 UserLocale=NULL
+2025-12-19T05:47:28.648Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] WQPoolAllocPoll : pollIx = 1, signalHandle = 812
+2025-12-19T05:47:28.648Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] WQPoolAllocPoll : pollIx = 2, signalHandle = 804
+2025-12-19T05:47:28.648Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VigorTransport listening on fd 888
+2025-12-19T05:47:28.648Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vigor_Init 1
+2025-12-19T05:47:28.648Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Connecting 'ui' to pipe '\\.\pipe\vmxdfbebc8292bfd9ab' with user '(null)'
+2025-12-19T05:47:28.664Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VMXVmdb: Local connection timeout: 60000 ms.
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VmdbAddConnection: cnxPath=/db/connection/#1/, cnxIx=1
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:490]: VMAutomation: Initializing VMAutomation.
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:742]: VMAutomationOpenListenerSocket() listening
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=0, newAppState=1870, success=1 additionalError=0
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Transitioned vmx/execState/val to poweredOff
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=1, newAppState=1873, success=1 additionalError=0
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=2, newAppState=1877, success=1 additionalError=0
+2025-12-19T05:47:28.759Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=3, newAppState=1881, success=1 additionalError=0
+2025-12-19T05:47:28.803Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IOPL_VBSRunning: VBS is set to 0
+2025-12-19T05:47:28.805Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] IOCTL_VMX86_SET_MEMORY_PARAMS already set
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID vendor: GenuineIntel
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID family: 0x6 model: 0x8e stepping: 0xc
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID codename: Amber Lake Y
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID name: Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000000, 0: 0x00000016 0x756e6547 0x6c65746e 0x49656e69
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000001, 0: 0x000806ec 0x00100800 0x7ffafbbf 0xbfebfbff
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000002, 0: 0x76036301 0x00f0b5ff 0x00000000 0x00c30000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000003, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000004, 0: 0x1c004121 0x01c0003f 0x0000003f 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000004, 1: 0x1c004122 0x01c0003f 0x0000003f 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000004, 2: 0x1c004143 0x00c0003f 0x000003ff 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000004, 3: 0x1c03c163 0x02c0003f 0x00001fff 0x00000006
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000004, 4: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000005, 0: 0x00000040 0x00000040 0x00000003 0x11142120
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000006, 0: 0x000027f7 0x00000002 0x00000009 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000007, 0: 0x00000000 0x029c67af 0x00000000 0xbc000600
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000008, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000009, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000a, 0: 0x07300404 0x00000000 0x00000000 0x00000603
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000b, 0: 0x00000001 0x00000002 0x00000100 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000b, 1: 0x00000004 0x00000008 0x00000201 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000b, 2: 0x00000000 0x00000000 0x00000002 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000c, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 0: 0x0000001f 0x00000440 0x00000440 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 1: 0x0000000f 0x00000440 0x00000100 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 2: 0x00000100 0x00000240 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 3: 0x00000040 0x000003c0 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 4: 0x00000040 0x00000400 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 5: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 6: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 7: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000d, 8: 0x00000080 0x00000000 0x00000001 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000e, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000f, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 0000000f, 1: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000010, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000010, 1: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000010, 2: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000010, 3: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000011, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000012, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000012, 1: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000012, 2: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000012, 3: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000013, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000014, 0: 0x00000001 0x0000000f 0x00000007 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000014, 1: 0x02490002 0x003f3fff 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000015, 0: 0x00000002 0x000000b0 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 00000016, 0: 0x00000834 0x00001068 0x00000064 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000000, 0: 0x80000008 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000001, 0: 0x00000000 0x00000000 0x00000121 0x2c100800
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000002, 0: 0x65746e49 0x2952286c 0x726f4320 0x4d542865
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000003, 0: 0x35692029 0x3230312d 0x20553031 0x20555043
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000004, 0: 0x2e312040 0x48473036 0x0000007a 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000005, 0: 0x00000000 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000006, 0: 0x00000000 0x00000000 0x01006040 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000007, 0: 0x00000000 0x00000000 0x00000000 0x00000100
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] hostCPUID level 80000008, 0: 0x00003027 0x00000000 0x00000000 0x00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] CPUID differences from hostCPUID.
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Physical APIC IDs: 0-7
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Physical X2APIC IDs: 0-7
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR       0x3a =                0x1
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x480 =   0xda040000000004
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x481 =       0x7f00000016
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x482 = 0xfff9fffe0401e172
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x483 =  0x1ffffff00036dff
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x484 =    0x3ffff000011ff
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x485 =         0x7004c1e7
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x486 =         0x80000021
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x487 =         0xffffffff
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x488 =             0x2000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x489 =           0x3727ff
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x48a =               0x2e
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x48b =   0x5fbcff00000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x48c =      0xf0106734141
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x48d =       0x7f00000016
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x48e = 0xfff9fffe04006172
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x48f =  0x1ffffff00036dfb
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x490 =    0x3ffff000011fb
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x491 =                0x1
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x492 =                  0
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x493 =                  0
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR 0xc0010114 =                  0
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR       0xce =         0x80000000
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x10a =               0x2b
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x122 =                  0
+2025-12-19T05:47:28.809Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Common: MSR      0x123 =                  0
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VMMon_GetkHzEstimate: Calculated 2112002 kHz
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] TSC Hz estimates: vmmon 2112002000, remembered 0, osReported 2101000000. Using 2112002000 Hz.
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] TSC first measured delta 361
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] TSC min delta 287
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: RefClockToPTSC 0 @ 10000000Hz -> 0 @ 2112002000Hz
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: RefClockToPTSC ((x * 3543351375) >> 24) + -2445461963581
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: tscOffset -2476140001185
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: using TSC
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: hardware TSCs are synchronized.
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: hardware TSCs may have been adjusted by the host.
+2025-12-19T05:47:28.810Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PTSC: current PTSC=128428
+2025-12-19T05:47:28.822Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] WQPoolAllocPoll : pollIx = 3, signalHandle = 1136
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ConfigVMX_Load: Loaded C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\Ubuntu 64.vmx in 1569 us
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ConfigCheck: No rules file found. Checks are disabled.
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] changing directory to C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\.
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Config file: C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\Ubuntu 64.vmx
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=1, newAppState=1873, success=1 additionalError=0
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=2, newAppState=1878, success=1 additionalError=0
+2025-12-19T05:47:29.367Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] LogRotation: Rotating to a new log file (keepOld 3) took 0.001557 seconds.
+2025-12-19T05:47:29.528Z -NOTICE vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] LogVMXReplace: Successful switching from temporary to permanent log file took 0.152081 seconds.
+2025-12-19T05:47:29.543Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] distroName is 'ubuntu'
+2025-12-19T05:47:29.590Z -NOTICE vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ConfigDB: Setting floppy0.clientDevice = "FALSE"
+2025-12-19T05:47:29.593Z -WARNING vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] PowerOn
+2025-12-19T05:47:29.593Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VMX_PowerOn: VMX build 24995812, UI build 24995812
+2025-12-19T05:47:29.593Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] HostWin32: WIN32 NUMA node 0, CPU mask 0x00000000000000ff
+2025-12-19T05:47:29.600Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=0, newAppState=1871, success=1 additionalError=0
+2025-12-19T05:47:29.600Z -NOTICE vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ConfigDB: Setting vmxstats.filename = "Ubuntu 64.scoreboard"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] STATSFILE: StatsFile 'C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\Ubuntu 64.scoreboard' created
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] HOST Windows version 10.0, build 26200, platform 2, ""
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- GLOBAL SETTINGS C:\ProgramData\VMware\VMware Workstation\settings.ini
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          printers.enabled = "FALSE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- NON PERSISTENT (null)
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- USER PREFERENCES C:\Users\rupak\AppData\Roaming\VMware\preferences.ini
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT   pref.lastUpdateCheckSec = "1766119860"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.keyboardAndMouse.vmHotKey.enabled = "FALSE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.keyboardAndMouse.vmHotKey.count = "0"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         vmWizard.guestKey = "ubuntu-64"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT vmWizard.installMediaType = "iso"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT vmWizard.isoLocationMRU.count = "1"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT vmWizard.isoLocationMRU0.location = "C:\Users\rupak\Downloads\ubuntu-24.04.3-desktop-amd64.iso"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window.count = "1"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab.count = "2"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab0.dest = ""
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab0.file = ""
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab0.type = "home"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab0.cnxType = "vmdb"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab0.focused = "FALSE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab1.dest = ""
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab1.file = "C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64-bit\Ubuntu 64-bit.vmx"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab1.type = "vm"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab1.cnxType = "vmdb"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tab1.focused = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.sidebar = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.sidebar.width = "200"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.statusBar = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.tabs = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.thumbnailBar = "FALSE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.thumbnailBar.size = "100"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.thumbnailBar.view = "opened-vms"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.placement.left = "64"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.placement.top = "64"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.placement.right = "1504"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.placement.bottom = "804"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT pref.ws.session.window0.maximized = "FALSE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- USER DEFAULTS C:\Users\rupak\AppData\Roaming\VMware\config.ini
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- HOST DEFAULTS C:\ProgramData\VMware\VMware Workstation\config.ini
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         authd.client.port = "902"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           authd.proxy.nfc = "vmware-hostd:ha-nfc"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled = "yes"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled.epoch = "16871"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.componentDownloadEnabled = "yes"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled = "yes"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled.epoch = "16871"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- SITE DEFAULTS C:\ProgramData\VMware\VMware Workstation\config.ini
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         authd.client.port = "902"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           authd.proxy.nfc = "vmware-hostd:ha-nfc"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled = "yes"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled.epoch = "16871"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.componentDownloadEnabled = "yes"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled = "yes"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled.epoch = "16871"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- NONPERSISTENT
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT            vmx.stdio.keep = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- COMMAND LINE
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT            vmx.stdio.keep = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- RECORDING
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT            vmx.stdio.keep = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- CONFIGURATION C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\Ubuntu 64.vmx 
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT            config.version = "8"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         virtualHW.version = "22"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT              mks.enable3d = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        pciBridge0.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        pciBridge4.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT     pciBridge4.virtualDev = "pcieRootPort"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      pciBridge4.functions = "8"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        pciBridge5.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT     pciBridge5.virtualDev = "pcieRootPort"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      pciBridge5.functions = "8"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        pciBridge6.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT     pciBridge6.virtualDev = "pcieRootPort"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      pciBridge6.functions = "8"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        pciBridge7.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT     pciBridge7.virtualDev = "pcieRootPort"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      pciBridge7.functions = "8"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT             vmci0.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT             hpet0.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT                     nvram = "Ubuntu 64.nvram"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT virtualHW.productCompatibility = "hosted"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        powerType.powerOff = "soft"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         powerType.powerOn = "soft"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         powerType.suspend = "soft"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           powerType.reset = "soft"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT               displayName = "Ubuntu 64"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT                   guestOS = "ubuntu-64"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT            tools.syncTime = "FALSE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          sound.autoDetect = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT            sound.fileName = "-1"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT             sound.present = "TRUE"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT                  numvcpus = "2"
+2025-12-19T05:47:29.817Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      cpuid.coresPerSocket = "1"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT               vcpu.hotadd = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT                   memsize = "2048"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT                mem.hotadd = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          scsi0.virtualDev = "lsilogic"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT             scsi0.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT             sata0.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          scsi0:0.fileName = "Ubuntu 64.vmdk"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           scsi0:0.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        sata0:0.deviceType = "cdrom-image"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          sata0:0.fileName = "autoinst.iso"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           sata0:0.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        sata0:1.deviceType = "cdrom-image"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          sata0:1.fileName = "C:\Users\rupak\Downloads\ubuntu-24.04.3-desktop-amd64.iso"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           sata0:1.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT               usb.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT              ehci.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT     svga.graphicsMemoryKB = "8388608"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT  ethernet0.connectionType = "nat"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT     ethernet0.addressType = "generated"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      ethernet0.virtualDev = "e1000"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          floppy0.fileType = "file"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          floppy0.fileName = "autoinst.flp"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         ethernet0.present = "TRUE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT        extendedConfigFile = "Ubuntu 64.vmxf"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT      floppy0.clientDevice = "FALSE"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         vmxstats.filename = "Ubuntu 64.scoreboard"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- USER DEFAULTS C:\Users\rupak\AppData\Roaming\VMware\config.ini 
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- HOST DEFAULTS C:\ProgramData\VMware\VMware Workstation\config.ini 
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         authd.client.port = "902"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           authd.proxy.nfc = "vmware-hostd:ha-nfc"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled = "yes"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled.epoch = "16871"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.componentDownloadEnabled = "yes"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled = "yes"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled.epoch = "16871"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- SITE DEFAULTS C:\ProgramData\VMware\VMware Workstation\config.ini 
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT         authd.client.port = "902"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT           authd.proxy.nfc = "vmware-hostd:ha-nfc"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled = "yes"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.autoSoftwareUpdateEnabled.epoch = "16871"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.componentDownloadEnabled = "yes"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled = "yes"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT installerDefaults.dataCollectionEnabled.epoch = "16871"
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT --- GLOBAL SETTINGS C:\ProgramData\VMware\VMware Workstation\settings.ini 
+2025-12-19T05:47:29.829Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DICT          printers.enabled = "FALSE"
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Powering on guestOS 'ubuntu-64' using the configuration for 'ubuntu-64'.
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ToolsISO: open of C:\Program Files (x86)\VMware\VMware Workstation\isoimages_manifest.txt.sig failed: Could not find the file
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ToolsISO: Unable to read signature file 'C:\Program Files (x86)\VMware\VMware Workstation\isoimages_manifest.txt.sig', ignoring.
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ToolsISO: Updated cached value for imageName to 'linux.iso'.
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] ToolsISO: Selected Tools ISO 'linux.iso' for 'ubuntu-64' guest.
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=1, newAppState=1873, success=1 additionalError=0
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] DEVSWAP: GuestOS does not require LSI adapter swap.
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Win32U_GetFileAttributes: GetFileAttributesExW("C:\Users\rupak\OneDrive\Documents\Virtual Machines\Ubuntu 64\Ubuntu 64.nvram", ...) failed, error: 2
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] The following VT-x features are required for VT-x support in VMware Workstation; however, these features are not available on this host:
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Module 'MonitorMode' power on failed.
+2025-12-19T05:47:29.832Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VMX_PowerOn: ModuleTable_PowerOn = 0
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=1, newAppState=1873, success=1 additionalError=0
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] STATSFILE: Amount of dynamic storage used: 520
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] STATSFILE: Number of entries made: 44
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] 
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Power on failure messages: This host supports Intel VT-x, but Intel VT-x is disabled.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Intel VT-x might be disabled if it has been disabled in the BIOS/firmware settings or the host has not been power-cycled since changing this setting.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] (1) Verify that the BIOS/firmware settings enable Intel VT-x and disable 'trusted execution.'
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] (2) Power-cycle the host if either of these BIOS/firmware settings have been changed.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] (3) Power-cycle the host if you have not done so since installing VMware Workstation.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] (4) Update the host's BIOS/firmware to the latest version.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VMware Workstation does not support the user level monitor on this host.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Module 'MonitorMode' power on failed.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Failed to start the virtual machine.
+2025-12-19T05:47:29.845Z +INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] 
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=0, newAppState=1870, success=1 additionalError=0
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Transitioned vmx/execState/val to poweredOff
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=0, newAppState=1870, success=0 additionalError=0
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4210]: Error VIX_E_FAIL in VMAutomation_ReportPowerOpFinished(): Unknown error
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:4172]: VMAutomation_ReportPowerOpFinished: statevar=0, newAppState=1870, success=1 additionalError=0
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Transitioned vmx/execState/val to poweredOff
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] WQPoolFreePoll : pollIx = 3, signalHandle = 1136
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:819]: VMAutomation_LateShutdown()
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Vix: [mainDispatch.c:774]: VMAutomationCloseListenerSocket. Closing listener socket.
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] Flushing VMX VMDB connections
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VmdbDbRemoveCnx: Removing Cnx from Db for '/db/connection/#1/'
+2025-12-19T05:47:29.845Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VmdbCnxDisconnect: Disconnect: closed pipe for pub cnx '/db/connection/#1/' (0)
+2025-12-19T05:47:29.853Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VigorTransport_ServerDestroy: server destroyed.
+2025-12-19T05:47:29.853Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] WQPoolFreePoll : pollIx = 2, signalHandle = 804
+2025-12-19T05:47:29.853Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] WQPoolFreePoll : pollIx = 1, signalHandle = 812
+2025-12-19T05:47:29.865Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] VMX exit (0).
+2025-12-19T05:47:29.865Z -INFO vmware-vmx.exe 12212 [ws@4413 threadName="vmx"] OBJLIB-LIB: ObjLib cleanup done.
